@@ -25,4 +25,4 @@ ln -sf "$COLORSCHEMES/zed.json" "$CONFIG_DIR/zed/themes/colors.json"
 
 ## TODO
 
-- complete theme generator (following instructions in [`theme_generator.md`](/theme_generator.md))
+- complete theme generator (following instructions in `</theme_generator/README.md>`)
