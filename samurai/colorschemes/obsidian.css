@@ -1,0 +1,142 @@
+/*****************************************/
+/*** samurai/colorschemes/obsidian.css ***/
+/*****************************************/
+
+body {
+    --font-text-theme: "NeverMind", sans-serif;
+    --font-monospace-theme: "JetBrainsMonoNL Nerd Font", monospace;
+    --font-preferred-size: 18px;
+    --background-primary-alt: var(--color-base-20);
+    --background-modifier-border-focus: var(--color-base-30);
+    --text-muted: var(--color-base-60);
+    --text-highlight-bg: var(--highlight-background-purple);
+    --h1-color: var(--color-accent);
+    --h2-color: var(--color-accent);
+    --h3-color: var(--color-accent);
+    --h4-color: var(--color-accent);
+    --h5-color: var(--color-accent);
+    --h6-color: var(--color-accent);
+    --link-color: var(--color-blue);
+    --link-external-color: var(--color-blue);
+    --link-external-decoration: none;
+    --link-external-decoration-hover: none;
+    --link-decoration: none;
+    --link-decoration-hover: none;
+    --table-header-color: var(--color-accent);
+    --code-background: var(--background-secondary);
+    --code-keyword: var(--color-purple);
+    --code-function: var(--color-cyan);
+    --code-operator: var(--code-normal);
+    --code-property: var(--color-yellow);
+    --code-value: var(--color-orange);
+    --code-comment: var(--text-muted);
+    --radius-s: 0;
+    --radius-m: 0;
+    --radius-l: 0;
+}
+
+.theme-light {
+    --color-base-00: #dce0e8;
+    --color-base-20: #e6e9ef;
+    --color-base-25: #eff1f5;
+    --color-base-30: #ccd0da;
+    --color-base-100: #4c4f69;
+    --color-red: #d20f39;
+    --color-orange: #fe640b;
+    --color-yellow: #df8e1d;
+    --color-green: #40a02b;
+    --color-cyan: #179299;
+    --color-blue: #1e66f5;
+    --color-purple: #8839ef;
+    --color-pink: #ea76cb;
+    --color-accent: var(--color-green);
+    --color-accent-1: var(--color-cyan);
+    --color-accent-2: var(--color-accent);
+}
+
+.theme-dark {
+    --color-base-00: #120a09;
+    --color-base-20: #1a0f0d;
+    --color-base-25: #251613;
+    --color-base-30: #33201b;
+    --color-base-60: #6e5348;
+    --color-base-70: #9a7f70;
+    --color-base-100: #ecc9a6;
+    --color-red: #e5534b;
+    --color-orange: #e8924f;
+    --color-yellow: #e0b85a;
+    --color-green: #8fa85a;
+    --color-cyan: #5fa8a0;
+    --color-blue: #6f93b5;
+    --color-purple: #a483ab;
+    --color-pink: #d9788f;
+    --color-accent: var(--color-red);
+    --color-accent-1: var(--color-yellow);
+    --color-accent-2: var(--color-accent);
+}
+
+/* centered tables */
+.markdown-preview-view table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.markdown-preview-view table th,
+.markdown-preview-view table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* centered images */
+.markdown-preview-view img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* bubble tab cards */
+.mod-root .workspace-tab-header-container-inner {
+    --tab-curve: 0;
+    --tab-radius: var(--radius-m);
+    --tab-radius-active: var(--radius-m);
+    gap: 4px;
+    padding-bottom: 4px;
+}
+
+.mod-root .workspace-tab-header::before,
+.mod-root .workspace-tab-header::after,
+.mod-root .workspace-tab-header-inner::before,
+.mod-root .workspace-tab-header-inner::after {
+    display: none !important;
+}
+
+.mod-root .workspace-tab-header {
+    padding: 0;
+    overflow: hidden;
+}
+
+.mod-root .workspace-tab-header .workspace-tab-header-inner {
+    height: 100%;
+    margin: 0;
+    padding: 14px 8px;
+    background: transparent !important;
+    box-shadow: none;
+}
+
+.mod-root .workspace-tab-header.is-active {
+    background: var(--background-primary);
+    border-color: var(--interactive-accent);
+}
+
+.mod-root .workspace-tab-header:not(.is-active):hover {
+    background: var(--background-modifier-hover);
+}
+
+.mod-root .workspace-tab-header:hover .workspace-tab-header-inner,
+.mod-root .workspace-tab-header .workspace-tab-header-inner:hover {
+    background: transparent !important;
+}
+
+div.internal-embed.is-loaded.file-embed.mod-empty-attachment {
+    background: var(--background-secondary);
+}

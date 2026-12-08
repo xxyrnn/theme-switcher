@@ -1,0 +1,20 @@
+@define-color bg0       #0a0b18;
+@define-color bg1       #180c22;
+@define-color bg2       #2a0938;
+@define-color bg3       #39173e;
+
+@define-color fg        #f2e5bb;
+
+@define-color red       #82222d;
+@define-color orange    #c4631f;
+@define-color yellow    #d9ad40;
+@define-color green     #309f73;
+@define-color cyan      #55efd5;
+@define-color blue      #3931b8;
+@define-color purple    #8207db;
+@define-color pink      #ed4bbc;
+
+@define-color grey0     #ab8e88;
+@define-color grey1     #d2b9b2;
+
+@define-color accent    @pink;

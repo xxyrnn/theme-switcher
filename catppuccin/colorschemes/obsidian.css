@@ -1,0 +1,182 @@
+/********************************************/
+/*** catppuccin/colorschemes/obsidian.css ***/
+/********************************************/
+
+body {
+    --font-text-theme: "NeverMind", sans-serif;
+    --font-monospace-theme: "JetBrainsMonoNL Nerd Font", monospace;
+    --font-preferred-size: 18px;
+    --background-primary-alt: var(--color-base-20);
+    --background-modifier-border-focus: var(--color-base-30);
+    --text-highlight-bg: var(--color-accent);
+    --h1-color: var(--color-accent);
+    --h2-color: var(--color-accent);
+    --h3-color: var(--color-accent);
+    --h4-color: var(--color-accent);
+    --h5-color: var(--color-accent);
+    --h6-color: var(--color-accent);
+    --link-color: var(--color-blue);
+    --link-external-color: var(--color-blue);
+    --link-external-decoration: none;
+    --link-external-decoration-hover: none;
+    --link-decoration: none;
+    --link-decoration-hover: none;
+    --text-muted: var(--color-base-60);
+    --table-header-color: var(--color-accent);
+    --code-background: var(--background-secondary);
+    --code-keyword: var(--color-purple);
+    --code-function: var(--color-cyan);
+    --code-operator: var(--code-normal);
+    --code-property: var(--color-yellow);
+    --code-value: var(--color-orange);
+    --code-comment: var(--text-muted);
+}
+
+.theme-light {
+    --color-base-00: #dce0e8;
+    --color-base-20: #e6e9ef;
+    --color-base-25: #eff1f5;
+    --color-base-30: #ccd0da;
+    --color-base-100: #4c4f69;
+    --color-red: #d20f39;
+    --color-orange: #fe640b;
+    --color-yellow: #df8e1d;
+    --color-green: #40a02b;
+    --color-cyan: #179299;
+    --color-blue: #1e66f5;
+    --color-purple: #8839ef;
+    --color-pink: #ea76cb;
+    --color-accent: var(--color-purple);
+    --color-accent-1: var(--color-orange);
+    --color-accent-2: var(--color-accent);
+}
+
+.theme-dark {
+    --color-base-00: #11111b;
+    --color-base-20: #181825;
+    --color-base-25: #1e1e2e;
+    --color-base-30: #313244;
+    --color-base-60: #585b70;
+    --color-base-70: #8a8c9b;
+    --color-base-100: #cdd6f4;
+    --color-red: #f38ba8;
+    --color-orange: #fab387;
+    --color-yellow: #f9e2af;
+    --color-green: #a6e3a1;
+    --color-cyan: #94e2d5;
+    --color-blue: #89b4fa;
+    --color-purple: #cba6f7;
+    --color-pink: #f5c2e7;
+    --color-accent: var(--color-purple);
+    --color-accent-1: var(--color-orange);
+    --color-accent-2: var(--color-accent);
+}
+
+/* centered tables */
+.markdown-preview-view table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.markdown-preview-view table th,
+.markdown-preview-view table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* centered images */
+.markdown-preview-view img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* bubble tab cards */
+.mod-root .workspace-tab-header-container-inner {
+    --tab-curve: 0;
+    --tab-radius: var(--radius-m);
+    --tab-radius-active: var(--radius-m);
+    gap: 4px;
+    padding-bottom: 4px;
+}
+
+.mod-root .workspace-tab-header::before,
+.mod-root .workspace-tab-header::after,
+.mod-root .workspace-tab-header-inner::before,
+.mod-root .workspace-tab-header-inner::after {
+    display: none !important;
+}
+
+.mod-root .workspace-tab-header {
+    padding: 0;
+    overflow: hidden;
+}
+
+.mod-root .workspace-tab-header .workspace-tab-header-inner {
+    height: 100%;
+    margin: 0;
+    padding: 14px 8px;
+    background: transparent !important;
+    box-shadow: none;
+}
+
+.mod-root .workspace-tab-header.is-active {
+    background: var(--background-primary);
+    border-color: var(--interactive-accent);
+}
+
+.mod-root .workspace-tab-header:not(.is-active):hover {
+    background: var(--background-modifier-hover);
+}
+
+.mod-root .workspace-tab-header:hover .workspace-tab-header-inner,
+.mod-root .workspace-tab-header .workspace-tab-header-inner:hover {
+    background: transparent !important;
+}
+
+div.internal-embed.is-loaded.file-embed.mod-empty-attachment {
+    background: var(--background-secondary);
+}
+
+/* rounded table corners */
+.markdown-rendered table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+    --table-radius: var(--radius-s);
+    border-collapse: separate;
+    border-spacing: 0;
+    border: none;
+}
+
+.markdown-rendered :is(th, td),
+.markdown-source-view.mod-cm6 .cm-table-widget :is(th, td) {
+    border: none;
+    border-right: var(--table-border-width) solid var(--table-border-color);
+    border-bottom: var(--table-border-width) solid var(--table-border-color);
+}
+
+.markdown-rendered thead :is(th, td),
+.markdown-source-view.mod-cm6 .cm-table-widget thead :is(th, td) {
+    border-top: var(--table-border-width) solid var(--table-border-color);
+}
+
+.markdown-rendered tr > :first-child,
+.markdown-source-view.mod-cm6 .cm-table-widget tr > :first-child {
+    border-left: var(--table-border-width) solid var(--table-border-color);
+}
+
+.markdown-rendered thead tr:first-child > :first-child,
+.markdown-source-view.mod-cm6 .cm-table-widget thead tr:first-child > :first-child {
+    border-top-left-radius: var(--table-radius);
+}
+.markdown-rendered thead tr:first-child > :last-child,
+.markdown-source-view.mod-cm6 .cm-table-widget thead tr:first-child > :last-child {
+    border-top-right-radius: var(--table-radius);
+}
+.markdown-rendered tbody tr:last-child > :first-child,
+.markdown-source-view.mod-cm6 .cm-table-widget tbody tr:last-child > :first-child {
+    border-bottom-left-radius: var(--table-radius);
+}
+.markdown-rendered tbody tr:last-child > :last-child,
+.markdown-source-view.mod-cm6 .cm-table-widget tbody tr:last-child > :last-child {
+    border-bottom-right-radius: var(--table-radius);
+}

@@ -1,0 +1,24 @@
+/***************************************/
+/*** samurai/colorschemes/colors.css ***/
+/***************************************/
+
+@define-color bg0       #120a09;
+@define-color bg1       #1a0f0d;
+@define-color bg2       #251613;
+@define-color bg3       #33201b;
+
+@define-color fg        #ecc9a6;
+
+@define-color red       #e5534b;
+@define-color orange    #e8924f;
+@define-color yellow    #e0b85a;
+@define-color green     #8fa85a;
+@define-color cyan      #5fa8a0;
+@define-color blue      #6f93b5;
+@define-color purple    #a483ab;
+@define-color pink      #d9788f;
+
+@define-color grey0     #6e5348;
+@define-color grey1     #9a7f70;
+
+@define-color accent    @red;

@@ -1,0 +1,51 @@
+@define-color bg0       #030303;
+@define-color bg1       #12130f;
+@define-color bg2       #151a16;
+@define-color bg3       #0f221c;
+
+@define-color fg        #e4f6dc;
+
+/************************************/
+/*** matrix/colorschemes/gtk4.css ***/
+/************************************/
+
+@define-color red       #5c0d10;
+@define-color orange    #873625;
+@define-color yellow    #9e7523;
+@define-color green     #008529;
+@define-color cyan      #1ca152;
+@define-color blue      #0d3747;
+@define-color purple    #5e3730;
+@define-color pink      #a97c5f;
+
+@define-color grey0     #638c7c;
+@define-color grey1     #c1d2d9;
+
+@define-color accent    @green;
+
+@define-color window_bg_color       @bg0;
+@define-color window_fg_color       @fg;
+@define-color accent_bg_color       @accent;
+@define-color accent_fg_color       @bg3;
+@define-color view_bg_color         @bg0;
+@define-color view_fg_color         @window_fg_color;
+@define-color headerbar_bg_color    @window_bg_color;
+@define-color headerbar_fg_color    @window_fg_color;
+@define-color sidebar_bg_color      @window_bg_color;
+@define-color sidebar_fg_color      @window_fg_color;
+@define-color card_bg_color         @bg1;
+@define-color card_fg_color         @window_fg_color;
+@define-color popover_bg_color      @card_bg_color;
+@define-color popover_fg_color      @window_fg_color;
+@define-color destructive_bg_color  @red;
+@define-color destructive_fg_color  @window_fg_color;
+@define-color success_bg_color      @green;
+@define-color success_fg_color      @window_fg_color;
+@define-color warning_bg_color      @yellow;
+@define-color warning_fg_color      @window_fg_color;
+@define-color info_bg_color         @blue;
+@define-color info_fg_color         @window_fg_color;
+
+window {
+    backdrop-filter: blur(20px);
+}

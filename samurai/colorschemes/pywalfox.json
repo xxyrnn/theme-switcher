@@ -1,0 +1,29 @@
+{
+    "checksum": "None",
+    "wallpaper": "~/.config/themes/matrix/wallpaper.jpg",
+    "alpha": "100",
+
+    "special": {
+        "background": "#120a09",
+        "foreground": "#ecc9a6",
+        "cursor": "#ecc9a6"
+    },
+    "colors": {
+        "color0": "#1a0f0d",
+        "color1": "#e5534b",
+        "color2": "#8fa85a",
+        "color3": "#e0b85a",
+        "color4": "#6f93b5",
+        "color5": "#a483ab",
+        "color6": "#5fa8a0",
+        "color7": "#6e5348",
+        "color8": "#33201b",
+        "color9": "#e5534b",
+        "color10": "#8fa85a",
+        "color11": "#e0b85a",
+        "color12": "#6f93b5",
+        "color13": "#a483ab",
+        "color14": "#5fa8a0",
+        "color15": "#9a7f70"
+    }
+}

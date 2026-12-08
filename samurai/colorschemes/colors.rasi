@@ -1,0 +1,22 @@
+* {
+    bg0:    #120a09;
+    bg1:    #1a0f0d;
+    bg2:    #251613;
+    bg3:    #33201b;
+
+    fg:     #ecc9a6;
+
+    red:    #e5534b;
+    orange: #e8924f;
+    yellow: #e0b85a;
+    green:  #8fa85a;
+    cyan:   #5fa8a0;
+    blue:   #6f93b5;
+    purple: #a483ab;
+    pink:   #d9788f;
+
+    grey0:  #6e5348;
+    grey1:  #9a7f70;
+
+    accent: #e5534b;
+}

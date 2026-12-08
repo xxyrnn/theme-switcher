@@ -1,0 +1,45 @@
+color-link default "#ecc9a6,#120a09"
+color-link comment "#6e5348"
+color-link selection "#6e534899"
+color-link hlsearch "#e5534b99"
+
+color-link identifier "#5fa8a0"
+color-link identifier.class "#5fa8a0"
+color-link identifier.var "#6f93b5"
+
+color-link constant "#e5534b"
+color-link constant.number "#e8924f"
+color-link constant.string "#8fa85a"
+
+color-link symbol "#ecc9a6"
+color-link symbol.brackets "#ecc9a6"
+color-link symbol.tag "#5fa8a0"
+
+color-link type "#a483ab"
+color-link type.keyword "#a483ab"
+
+color-link special "#d9788f"
+color-link statement "#d9788f"
+color-link preproc "#6e5348"
+
+color-link underlined "#6f93b5"
+color-link error "bold #e5534b"
+color-link todo "bold #e8924f"
+
+color-link diff-added "#8fa85a"
+color-link diff-modified "#e0b85a"
+color-link diff-deleted "#e5534b"
+
+color-link gutter-error "#e5534b"
+color-link gutter-warning "#e0b85a"
+
+color-link scrollbar "#ecc9a699"
+color-link statusline "#9a7f70,#1a0f0d"
+color-link tabbar "#9a7f70,#1a0f0d"
+color-link indent-char "#9a7f70"
+color-link line-number "#e5534b"
+color-link current-line-number "#ecc9a6"
+
+color-link cursor-line "#33201b"
+color-link color-column "#e5534b"
+color-link type.extended "default"

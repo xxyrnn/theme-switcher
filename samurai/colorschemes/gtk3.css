@@ -1,0 +1,49 @@
+/*************************************/
+/*** samurai/colorschemes/gtk3.css ***/
+/*************************************/
+
+@import url("file:///usr/share/themes/adw-gtk3-dark/gtk-3.0/gtk.css");
+
+@define-color bg0       #120a09;
+@define-color bg1       #1a0f0d;
+@define-color bg2       #251613;
+@define-color bg3       #33201b;
+
+@define-color fg        #ecc9a6;
+
+@define-color red       #e5534b;
+@define-color orange    #e8924f;
+@define-color yellow    #e0b85a;
+@define-color green     #8fa85a;
+@define-color cyan      #5fa8a0;
+@define-color blue      #6f93b5;
+@define-color purple    #a483ab;
+@define-color pink      #d9788f;
+
+@define-color grey0     #6e5348;
+@define-color grey1     #9a7f70;
+
+@define-color accent    @red;
+
+@define-color window_bg_color       @bg0;
+@define-color window_fg_color       @fg;
+@define-color accent_bg_color       @accent;
+@define-color accent_fg_color       @bg3;
+@define-color view_bg_color         @bg0;
+@define-color view_fg_color         @window_fg_color;
+@define-color headerbar_bg_color    @window_bg_color;
+@define-color headerbar_fg_color    @window_fg_color;
+@define-color sidebar_bg_color      @window_bg_color;
+@define-color sidebar_fg_color      @window_fg_color;
+@define-color card_bg_color         @bg1;
+@define-color card_fg_color         @window_fg_color;
+@define-color popover_bg_color      @card_bg_color;
+@define-color popover_fg_color      @window_fg_color;
+@define-color destructive_bg_color  @red;
+@define-color destructive_fg_color  @window_fg_color;
+@define-color success_bg_color      @green;
+@define-color success_fg_color      @window_fg_color;
+@define-color warning_bg_color      @yellow;
+@define-color warning_fg_color      @window_fg_color;
+@define-color info_bg_color         @blue;
+@define-color info_fg_color         @window_fg_color;
