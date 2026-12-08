@@ -9,7 +9,7 @@ body {
     --background-primary-alt: var(--color-base-20);
     --background-modifier-border-focus: var(--color-base-30);
     --text-muted: var(--color-base-60);
-    --text-highlight-bg: var(--highlight-background-purple);
+    --text-highlight-bg: var(--highlight-background-green);
     --h1-color: var(--color-accent);
     --h2-color: var(--color-accent);
     --h3-color: var(--color-accent);
