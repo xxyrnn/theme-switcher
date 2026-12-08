@@ -283,7 +283,8 @@
                 "storage.modifier",
                 "storage.type.function",
                 "storage.type.class",
-                "punctuation.definition.keyword.css"
+                "punctuation.definition.keyword.css",
+                "variable.parameter.function.language.special"
             ],
             "settings": { "foreground": "#b48ead" }
         },
