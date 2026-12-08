@@ -2,36 +2,51 @@ import json
 import os
 import sys
 
-from modules import generate_json
+from modules.generate_json import JsonGenerator
 
-CONFIG_DIR = os.getenv("XDG_CONFIG_HOME")
+CONFIG_DIR = os.getenv(
+    "XDG_CONFIG_HOME",
+    os.path.join(os.getenv("HOME"), ".config")
+)
 
 
-def load_colors() -> dict[str, str]:
-    COLORS_FILE = CONFIG_DIR + "/themes/colors.json"
+def load_themes() -> dict[str, dict[str, str]]:
+    COLORS_FILE = os.path.join(CONFIG_DIR, "themes", "colors.json")
 
     try:
-        with open(COLORS_FILE, "r", encoding="UTF-8") as f:
-            colors = json.load(f)
+        with open(COLORS_FILE, 'r', encoding="UTF-8") as f:
+            themes = json.load(f)
     except IOError:
-        print("[!] ERROR: unable to open colors file")
+        print("[!] ERROR - unable to open colors file", file=sys.stderr)
         exit(1)
 
-    return colors
+    return themes
 
 
 if __name__ == "__main__":
-    if not CONFIG_DIR:
-        print("[!] ERROR: $XDG_CONFIG_HOME not declared")
-        print("\tAdd it to your shell's configuration file or run")
-        print(f"\n\tXDG_CONFIG_HOME='$HOME/.config' python3 {sys.argv[0]}")
+    if not os.path.isdir(CONFIG_DIR):
+        print("[!] ERROR - unable to find config directory", file=sys.stderr)
         exit(1)
 
-    COLORS = load_colors()
+    TEMPLATES_DIR = os.path.join(CONFIG_DIR, "themes", "theme_generator", "templates")
 
-    ## JSON
-    if generate_json.generate_colorscheme(COLORS):
-        print("[*] JSON colorschemes generated")
-    else:
-        print("[!] ERROR: unable to generate JSON colorschemes")
+    if not os.path.isdir(TEMPLATES_DIR):
+        print(f"[!] ERROR - {TEMPLATES_DIR}: directory not found", file=sys.stderr)
         exit(1)
+
+    THEMES = load_themes()
+
+    # generators
+    json_generator = JsonGenerator(CONFIG_DIR, TEMPLATES_DIR)
+
+    for theme_name, colors in THEMES.items():
+        print("[*] Generating colorschemes for theme", theme_name)
+
+        # json
+        ok = json_generator.generate(theme_name, colors)
+
+        if not ok:
+            print("[!] ERROR - unable to generate JSON colorschemes", file=sys.stderr)
+            exit(1)
+
+        print("[*] JSON colorschemes successfully generated")
