@@ -36,19 +36,19 @@ body {
 }
 
 .theme-light {
-    --color-base-00: #dce0e8;
-    --color-base-20: #e6e9ef;
-    --color-base-25: #eff1f5;
-    --color-base-30: #ccd0da;
-    --color-base-100: #4c4f69;
-    --color-red: #d20f39;
-    --color-orange: #fe640b;
-    --color-yellow: #df8e1d;
-    --color-green: #40a02b;
-    --color-cyan: #179299;
-    --color-blue: #1e66f5;
-    --color-purple: #8839ef;
-    --color-pink: #ea76cb;
+    --color-base-00: #eceff4;
+    --color-base-20: #e5e9f0;
+    --color-base-25: #d8dee9;
+    --color-base-30: #4c566a;
+    --color-base-100: #2e3440;
+    --color-red: #bf616a;
+    --color-orange: #d08770;
+    --color-yellow: #ebcb8b;
+    --color-green: #a3be8c;
+    --color-cyan: #88c0d0;
+    --color-blue: #5e81ac;
+    --color-purple: #b48ead;
+    --color-pink: #d48ead;
     --color-accent: var(--color-cyan);
     --color-accent-1: var(--color-purple);
     --color-accent-2: var(--color-accent);
