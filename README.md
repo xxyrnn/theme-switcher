@@ -8,7 +8,7 @@
     git clone https://github.com/xxyrnn/theme-switcher ~/.config/themes
     ```
 
-2. Get the Quickshell configuration from my [dotfiles](https://github.com/xxyrnn/dotfiles/tree/main/.config))
+2. Get the Quickshell configuration from my [dotfiles](https://github.com/xxyrnn/dotfiles/tree/main/.config)
    and place it into `~/.config/`
 
 ## Usage
