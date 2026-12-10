@@ -12,15 +12,15 @@ git clone https://github.com/xxyrnn/theme-switcher ~/.config/themes
 
 Add a keybinding to your window manager's/compositor's configuration:
 
-### Hyprland
+### Hyprland <= 0.54.0
 
 ```hyprlang
-# hyprland <= 0.54.0
 bind = $mainMod, T, exec, $HOME/.config/themes/rofi-launcher.sh
 ```
 
+### Hyprland >= 0.55.0
+
 ```lua
--- hyprland >= 0.55.0
 hl.bind(main_mod .. " + T", hl.dsp.exec_cmd("~/.config/themes/rofi-launcher.sh"))
 ```
 
