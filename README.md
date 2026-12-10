@@ -2,11 +2,14 @@
 
 ## Installation
 
-Just clone the repo into `~/.config/themes` by running the following command:
+1. Clone the repo into `~/.config/themes` by running the following command:
 
-```bash
-git clone https://github.com/xxyrnn/theme-switcher ~/.config/themes
-```
+    ```bash
+    git clone https://github.com/xxyrnn/theme-switcher ~/.config/themes
+    ```
+
+2. Get the Quickshell configuration from my [dotfiles](https://github.com/xxyrnn/dotfiles/tree/main/.config))
+   and place it into `~/.config/`
 
 ## Usage
 
@@ -41,6 +44,28 @@ bindsym $mod+t exec ~/.config/themes/rofi-launcher.sh
 After adding the keybinding, use it to select one of the themes and it will be passed to
 `apply-theme.sh`, which will link the various files to the correct locations. \
 Do this again every time you want to change your theme.
+
+## Showcase
+
+### Catppuccin (own variation)
+
+![Catppuccin Screenshot](https://github.com/user-attachments/assets/51da0612-4e51-439e-9489-1b27e2317656)
+
+### Matrix
+
+![Matrix Screenshot](https://github.com/user-attachments/assets/b7e0fd57-522c-4132-a6c5-97846833302a)
+
+### Nord (own variation)
+
+![Nord Screenshot](https://github.com/user-attachments/assets/b6256123-f721-446d-bc63-4ddf0f52d0fa)
+
+### Samurai
+
+![Samurai Screenshot](https://github.com/user-attachments/assets/2c660e36-47dd-44c8-91de-c7d4d417aa44)
+
+### Vaporwave
+
+![Vaporwave Screenshot](https://github.com/user-attachments/assets/f89ff278-c9b7-458d-9f54-b9ff9c77641c)
 
 ## More Available Colorschemes / Configs
 
