@@ -1,43 +1,101 @@
 # Theme Switcher
 
-There are also themes for `foot`, `waybar`, `swaync` and `zed`. `waybar` and hyprland's plugin
-`hyprbars` also have different configs. \
-To use them, just add the following code to [`apply-theme.sh`](/apply-theme.sh):
+## Installation
+
+Just clone the repo into `~/.config/themes` by running the following command:
 
 ```bash
-# hyprpm
-# NOTE: make sure this always stays before `hyprctl reload` or hyprland plugin configurations
-# will not be reloaded
-ln -sf "$CONFIGS/hypr/hyprbars.lua" "$CONFIG_DIR/hypr/modules/plugins/hyprbars.lua"
+git clone https://github.com/xxyrnn/theme-switcher ~/.config/themes
+```
 
-# waybar
+## Usage
+
+Add a keybinding to your window manager's/compositor's configuration (usually in
+`~/.config/\<wm_name or compositor_name\>/`):
+
+### Hyprland
+
+```hyprlang
+# hyprland <= 0.54.0
+bind = $mainMod, T, exec, $HOME/.config/themes/rofi-launcher.sh
+```
+
+```lua
+-- hyprland >= 0.55.0
+hl.bind(main_mod .. " + T", hl.dsp.exec_cmd("~/.config/themes/rofi-launcher.sh"))
+```
+
+### Niri
+
+```kdl
+binds {
+    Mod+T { spawn "~/.config/themes/rofi-launcher.sh"; }
+}
+```
+
+### Sway / i3
+
+```conf
+bindsym $mod+t exec ~/.config/themes/rofi-launcher.sh
+```
+
+After adding the keybinding, use it to select one of the themes and it will be passed to
+`apply-theme.sh`, which will link the various files to the correct locations. \
+Do this again every time you want to change your theme.
+
+## More Available Colorschemes / Configs
+
+Add the following snippets to [`apply-theme.sh`](/apply-theme.sh) to use them.
+
+### hyprpm
+
+```bash
+ln -sf "$CONFIGS/hypr/hyprbars.lua" "$CONFIG_DIR/hypr/modules/plugins/hyprbars.lua"
+```
+
+> [!WARNING]
+> Make sure this stays before `hyprctl reload`, otherwise the plugin config will not
+> be reloaded.
+
+### waybar
+
+```bash
 ln -sf "$COLORSCHEMES/colors.css" "$CONFIG_DIR/waybar/colors.css"
 ln -sf "$CONFIGS/waybar/config.jsonc" "$CONFIG_DIR/waybar/config.jsonc"
 ln -sf "$CONFIGS/waybar/style.css" "$CONFIG_DIR/waybar/style.css"
 pkill waybar && waybar &
+```
 
-# foot
+### foot
+
+```bash
 ln -sf "$COLORSCHEMES/foot.ini" "$CONFIG_DIR/foot/colors.ini"
 pkill -SIGUSR1 foot
+```
 
-# swaync
+### swaync
+
+```bash
 ln -sf "$COLORSCHEMES/colors.css" "$CONFIG_DIR/swaync/colors.css"
 swaync-client --reload-css
+```
 
-# zed
+### zed
+
+```bash
 ln -sf "$COLORSCHEMES/zed.json" "$CONFIG_DIR/zed/themes/colors.json"
 ```
 
-On my system I set Qt to follow the GTK3 theme, but if you prefer to use `qt6ct`, add the
-following code to [`apply-theme.sh`](/apply-theme.sh):
+### qt6ct
+
+On Arch Linux you can set Qt to follow the GTK3 theme by installing the `qadwaitadecorations-qt6`
+package and setting the `QT_QPA_PLATFORMTHEME` environment variable to `gtk3`. \
+If instead you prefer to use `qt6ct`, use this snippet:
 
 ```bash
-# qt
-# NOTE: make sure this stays before quickshell, otherwise it will keep using the previous qt colors
 ln -sf "$COLORSCHEMES/qt6ct.conf" "$CONFIG_DIR/qt6ct/colors/xyrn.conf"
 ```
 
-## TODO
-
-- complete theme generator (by following instructions in
-[`theme_generator/README.md`](/theme_generator/README.md))
+> [!WARNING]
+> Make sure this stays before `quickshell`, otherwise the menus in the bar will keep using the
+> previous `qt6ct` colorscheme.
