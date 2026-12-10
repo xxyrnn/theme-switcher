@@ -22,10 +22,6 @@ notify-send "Changing Theme" "Applying: $THEME"
 awww img "$THEME_PATH/wallpaper.jpg" --transition-type center --transition-fps 60 --transition-step 255
 ln -sf "$THEME_PATH/wallpaper.jpg" "$CONFIG_DIR/hypr/hyprlock/wallpaper" # make it available to hyprlock
 
-# hyprpm
-# NOTE: make sure this always stays before `hyprctl reload` or hyprland plugin configurations will not be reloaded
-# ln -sf "$CONFIGS/hypr/hyprbars.lua" "$CONFIG_DIR/hypr/modules/plugins/hyprbars.lua"
-
 # hyprland
 ln -sf "$CONFIGS/hypr/looks.lua" "$CONFIG_DIR/hypr/modules/looks.lua"
 ln -sf "$COLORSCHEMES/hyprland.lua" "$CONFIG_DIR/hypr/modules/colors.lua"
@@ -36,10 +32,6 @@ hyprctl reload
 ln -sf "$COLORSCHEMES/gtk3.css" "$CONFIG_DIR/gtk-3.0/gtk.css"
 ln -sf "$COLORSCHEMES/gtk4.css" "$CONFIG_DIR/gtk-4.0/gtk.css"
 systemctl --user restart xdg-desktop-portal-gtk xdg-desktop-portal
-
-# qt
-# NOTE: make sure this stays before quickshell, otherwise it will keep using the previous qt colors
-ln -sf "$COLORSCHEMES/qt6ct.conf" "$CONFIG_DIR/qt6ct/colors/xyrn.conf"
 
 # quickshell
 PREV_THEME=$(cat "$CONFIG_DIR/themes/current_theme")
