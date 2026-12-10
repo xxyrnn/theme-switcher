@@ -10,8 +10,7 @@ git clone https://github.com/xxyrnn/theme-switcher ~/.config/themes
 
 ## Usage
 
-Add a keybinding to your window manager's/compositor's configuration (usually in
-`~/.config/\<wm_name or compositor_name\>/`):
+Add a keybinding to your window manager's/compositor's configuration:
 
 ### Hyprland
 
