@@ -6,6 +6,7 @@ body {
     --font-text-theme: "NeverMind", sans-serif;
     --font-monospace-theme: "JetBrainsMonoNL Nerd Font", monospace;
     --font-preferred-size: 18px;
+    --line-height-normal: 1;
     --background-primary-alt: var(--color-base-20);
     --background-modifier-border-focus: var(--color-base-30);
     --text-muted: var(--color-base-60);
@@ -73,6 +74,38 @@ body {
     --color-accent: var(--color-red);
     --color-accent-1: var(--color-yellow);
     --color-accent-2: var(--color-accent);
+}
+
+.callout[data-callout="tip"] {
+    --callout-color: var(--color-cyan);
+}
+
+.callout[data-callout="info"] {
+    --callout-color: var(--color-blue);
+}
+
+.callout[data-callout="todo"] {
+    --callout-color: var(--color-orange);
+}
+
+.callout[data-callout="success"] {
+    --callout-color: var(--color-green);
+}
+
+.callout[data-callout="warning"] {
+    --callout-color: var(--color-yellow);
+}
+
+.callout[data-callout="error"] {
+    --callout-color: var(--color-red);
+}
+
+.callout[data-callout="quote"] {
+    --callout-color: var(--color-base-60);
+}
+
+.callout[data-callout="example"] {
+    --callout-color: var(--color-purple);
 }
 
 /* centered tables */
