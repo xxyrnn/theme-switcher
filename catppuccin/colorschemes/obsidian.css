@@ -6,8 +6,10 @@ body {
     --font-text-theme: "NeverMind", sans-serif;
     --font-monospace-theme: "JetBrainsMonoNL Nerd Font", monospace;
     --font-preferred-size: 18px;
+    --line-height-normal: 1;
     --background-primary-alt: var(--color-base-20);
     --background-modifier-border-focus: var(--color-base-30);
+    --text-muted: var(--color-base-60);
     --text-highlight-bg: var(--highlight-background-purple);
     --h1-color: var(--color-accent);
     --h2-color: var(--color-accent);
@@ -21,8 +23,9 @@ body {
     --link-external-decoration-hover: none;
     --link-decoration: none;
     --link-decoration-hover: none;
-    --text-muted: var(--color-base-60);
+    --list-marker-color: var(--color-accent);
     --table-header-color: var(--color-accent);
+    --table-cell-vertical-alignment: bottom;
     --code-background: var(--background-secondary);
     --code-keyword: var(--color-purple);
     --code-function: var(--color-cyan);
@@ -33,19 +36,21 @@ body {
 }
 
 .theme-light {
-    --color-base-00: #dce0e8;
-    --color-base-20: #e6e9ef;
-    --color-base-25: #eff1f5;
-    --color-base-30: #ccd0da;
-    --color-base-100: #4c4f69;
-    --color-red: #d20f39;
-    --color-orange: #fe640b;
-    --color-yellow: #df8e1d;
-    --color-green: #40a02b;
-    --color-cyan: #179299;
-    --color-blue: #1e66f5;
-    --color-purple: #8839ef;
-    --color-pink: #ea76cb;
+    --color-base-00: #cdd6f4;
+    --color-base-20: #8a8c9b;
+    --color-base-25: #585b70;
+    --color-base-30: #313244;
+    --color-base-60: #1e1e2e;
+    --color-base-70: #181825;
+    --color-base-100: #11111b;
+    --color-red: #f38ba8;
+    --color-orange: #fab387;
+    --color-yellow: #f9e2af;
+    --color-green: #a6e3a1;
+    --color-cyan: #94e2d5;
+    --color-blue: #89b4fa;
+    --color-purple: #cba6f7;
+    --color-pink: #f5c2e7;
     --color-accent: var(--color-purple);
     --color-accent-1: var(--color-orange);
     --color-accent-2: var(--color-accent);
@@ -72,6 +77,11 @@ body {
     --color-accent-2: var(--color-accent);
 }
 
+.callout {
+    --callout-border-width: 2px;
+    --callout-border-opacity: 0.5;
+}
+
 /* centered tables */
 .markdown-preview-view table {
     margin-left: auto;
@@ -81,7 +91,6 @@ body {
 .markdown-preview-view table th,
 .markdown-preview-view table td {
     text-align: center;
-    vertical-align: middle;
 }
 
 /* centered images */
