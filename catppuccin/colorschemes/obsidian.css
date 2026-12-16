@@ -37,7 +37,7 @@ body {
     --list-marker-color: var(--color-accent);
     --table-header-color: var(--color-accent);
     --table-cell-vertical-alignment: bottom;
-    --code-background: var(--color-base-25);
+    --code-background: var(--background-secondary);
     --code-comment: var(--text-muted);
     --code-function: var(--color-cyan);
     --code-important: var(--color-orange);
