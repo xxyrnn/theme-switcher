@@ -6,7 +6,6 @@ body {
     --font-text-theme: "NeverMind", sans-serif;
     --font-monospace-theme: "JetBrainsMonoNL Nerd Font", monospace;
     --font-preferred-size: 18px;
-    --background-primary-alt: var(--color-base-20);
     --background-primary: var(--color-base-00);
     --background-primary-alt: var(--color-base-20);
     --background-secondary: var(--color-base-25);
