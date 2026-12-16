@@ -6,9 +6,13 @@ body {
     --font-text-theme: "NeverMind", sans-serif;
     --font-monospace-theme: "JetBrainsMonoNL Nerd Font", monospace;
     --font-preferred-size: 18px;
-    --line-height-normal: 1;
+    --background-primary: var(--color-base-00);
     --background-primary-alt: var(--color-base-20);
-    --background-modifier-border-focus: var(--color-base-30);
+    --background-secondary: var(--color-base-25);
+    --background-secondary-alt: var(--color-base-30);
+    --background-modifier-border: var(--color-base-30);
+    --background-modifier-border-hover: var(--color-accent);
+    --background-modifier-border-focus: var(--color-accent);
     --text-muted: var(--color-base-60);
     --text-highlight-bg: var(--highlight-background-purple);
     --h1-color: var(--color-accent);
