@@ -3,24 +3,31 @@
 /********************************************/
 
 body {
-    --font-text-theme: "NeverMind", sans-serif;
+    --background-primary: var(--color-base-00);
+    --background-primary-alt: var(--background-primary);
+    --background-secondary: var(--color-base-20);
+    --background-secondary-alt: var(--background-secondary);
+    --background-modifier-border: var(--color-base-30);
+    --background-modifier-border-hover: var(--background-modifier-border);
+    --background-modifier-border-focus: var(--color-accent);
+    --font-interface-theme: "NeverMind", sans-serif;
+    --font-text-theme: var(--font-interface-theme);
     --font-monospace-theme: "JetBrainsMonoNL Nerd Font", monospace;
     --font-preferred-size: 18px;
-    --background-primary: var(--color-base-00);
-    --background-primary-alt: var(--color-base-20);
-    --background-secondary: var(--color-base-25);
-    --background-secondary-alt: var(--color-base-30);
-    --background-modifier-border: var(--color-base-30);
-    --background-modifier-border-hover: var(--color-accent);
-    --background-modifier-border-focus: var(--color-accent);
-    --text-muted: var(--color-base-60);
-    --text-highlight-bg: var(--highlight-background-purple);
+    --line-height-normal: 1.3;
+    --line-height-tight: 1.1;
+    --heading-spacing: 1em;
     --h1-color: var(--color-accent);
     --h2-color: var(--color-accent);
     --h3-color: var(--color-accent);
     --h4-color: var(--color-accent);
     --h5-color: var(--color-accent);
     --h6-color: var(--color-accent);
+    --text-muted: var(--color-base-60);
+    --text-on-accent: var(--color-base-30);
+    --text-on-accent-inverted: var(--color-base-100);
+    --text-highlight-bg: var(--highlight-background-accent);
+    --p-spacing: 15px;
     --link-color: var(--color-blue);
     --link-external-color: var(--color-blue);
     --link-external-decoration: none;
@@ -30,13 +37,17 @@ body {
     --list-marker-color: var(--color-accent);
     --table-header-color: var(--color-accent);
     --table-cell-vertical-alignment: bottom;
-    --code-background: var(--background-secondary);
-    --code-keyword: var(--color-purple);
+    --code-background: var(--color-base-25);
+    --code-comment: var(--text-muted);
     --code-function: var(--color-cyan);
+    --code-important: var(--color-orange);
+    --code-keyword: var(--color-purple);
     --code-operator: var(--code-normal);
     --code-property: var(--color-yellow);
+    --code-punctuation: var(--code-normal);
+    --code-string: var(--color-green);
+    --code-tag: var(--color-orange);
     --code-value: var(--color-orange);
-    --code-comment: var(--text-muted);
 }
 
 .theme-light {
